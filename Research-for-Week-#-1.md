@@ -4,7 +4,25 @@ GIT is defined as distributed version control system, allowing users to track ch
 
 **Configuration:** In order to use git at your computer, you need to install it. You can find suitable git version [here](https://git-scm.com/downloads). After you install it, you can use your terminal for git commands.
 
-**Initialization and Check Status:** You need repositories to work with git. Repositories are some kind of containers having files of your git. Below command enables you create an empty repository.
+**Initialization and Check Status:** You need repositories to work with git. Repositories are some kind of containers having files of your git. **_init_** command enables you create an empty repository. A hidden folder ".git" is created when you run this command. If you want to see what's the status of your repository, you can use **_status_** command for this. 
 
             git init
+            git status
 
+**Staging and Committing:** Whenever you make a change on your files in repository, you can see this modified files with **_status_** command. If you want to make these changes applied in your work, first you need **_add_** these work into your git. This is called staging. This means you are actively working those files. After your work is done, you need to commit your progress with **_commit_** command, then a "commit" object is created with a unique id. This ID is combination of content, author, date, log, and previous commitment.
+
+Previous commitments is not changed when new commitments are created, and you can jump into any previous commitment to see previous versions of job done.
+
+            git add "file_name"                      : Add "file_name" into git
+            git add .                                : Add all modified files into git
+            git commit -m "Your message"             : Commits the change on the active timeline (branch) with a unique id
+
+**Branches:** You can 
+
+            git branch
+            git branch "branch_name"
+            git checkout "branch_name"
+
+**Merging:** 
+
+            git merge "branch_to_merge"
