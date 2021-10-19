@@ -6,23 +6,29 @@ GIT is defined as distributed version control system, allowing users to track ch
 
 **Initialization and Check Status:** You need repositories to work with git. Repositories are some kind of containers having files of your git. **_init_** command enables you create an empty repository. A hidden folder ".git" is created when you run this command. If you want to see what's the status of your repository, you can use **_status_** command for this. 
 
-            git init
-            git status
+       git init
+       git status
 
 **Staging and Committing:** Whenever you make a change on your files in repository, you can see this modified files with **_status_** command. If you want to make these changes applied in your work, first you need **_add_** these work into your git. This is called staging. This means you are actively working those files. After your work is done, you need to commit your progress with **_commit_** command, then a "commit" object is created with a unique id. This ID is combination of content, author, date, log, and previous commitment.
 
-Previous commitments is not changed when new commitments are created, and you can jump into any previous commitment to see previous versions of job done.
+Previous commitments is not changed when new commitments are created, and you can jump into any previous commitment to see previous versions of job done. You can do this with **_checkout_** command.
 
-            git add "file_name"                      : Add "file_name" into git
-            git add .                                : Add all modified files into git
-            git commit -m "Your message"             : Commits the change on the active timeline (branch) with a unique id
+       git add "file_name"                      : Add "file_name" into git
+       git add .                                : Add all modified files into git
+       git commit -m "Your message"             : Commits the change on the active timeline (branch) with a unique id
+       git checkout "Commitment_ID"             : Load mentioned committed versions of files
 
-**Branches:** You can 
+**Branches:** You can think branches as new timelines for development. When you initialize a git, you have "master" as a default timeline/branch. Since git enable multiple users to work collaboratively and simultaneously on the same project, some users may want to change on code without affecting others work. This is possible with creating new branches and committing the changes on these branches without affecting others work on other branches. You can use **_branch_** command for these actions. 
 
-            git branch
-            git branch "branch_name"
-            git checkout "branch_name"
+In order to select in which branch you want to progress, you need to use **_checkout_** command. This enables you to track your progress on the selected branch, and any new commitments are related into this path.
+
+       git branch                               : List branches in the git
+       git branch "branch_name"                 : Create a new branch with "branch_name"
+       git checkout "branch_name"               : Add "file_name" into git
 
 **Merging:** 
 
-            git merge "branch_to_merge"
+       git merge "branch_to_merge"
+
+**Collaboration:** 
+
