@@ -26,9 +26,7 @@ In order to select in which branch you want to progress, you need to use **_chec
        git branch "branch_name"                 : Create a new branch with "branch_name"
        git checkout "branch_name"               : Add "file_name" into git
 
-**Merging:** 
+**Merging:** When you make progress on different branches you need to combine this work, and commit the updates as a whole product. In order to do this activity, you apply **_merge_** command. After commitment, last commitment is flagged with target branch name.
 
-       git merge "branch_to_merge"
-
-**Collaboration:** 
+       git merge "branch_to_merge" "target_branch"
 
