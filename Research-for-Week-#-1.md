@@ -31,6 +31,6 @@ In order to select in which branch you want to progress, you need to use **_chec
        git merge "branch_to_merge" "target_branch"
 
 ## Resources:
-[Git Tutorial For Dummies](https://www.youtube.com/watch?v=mJ-qvsxPHpY)
-[Learn Git In 15 Minutes](https://www.youtube.com/watch?v=USjZcfj8yxE)
-[Git For Ages 4 And Up](https://youtu.be/ 1ffBJ4sVUb4)
+[Git Tutorial For Dummies](https://www.youtube.com/watch?v=mJ-qvsxPHpY)   
+[Learn Git In 15 Minutes](https://www.youtube.com/watch?v=USjZcfj8yxE)  
+[Git For Ages 4 And Up](https://youtu.be/1ffBJ4sVUb4)   
