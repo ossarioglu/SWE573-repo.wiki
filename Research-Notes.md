@@ -34,3 +34,8 @@ In order to select in which branch you want to progress, you need to use **_chec
 [Git Tutorial For Dummies](https://www.youtube.com/watch?v=mJ-qvsxPHpY)   
 [Learn Git In 15 Minutes](https://www.youtube.com/watch?v=USjZcfj8yxE)  
 [Git For Ages 4 And Up](https://youtu.be/1ffBJ4sVUb4)   
+
+
+# What's WikiData and Usage?
+
+WikiData is an open source platform to find different types of data. It's a collaboratively feed source. 
