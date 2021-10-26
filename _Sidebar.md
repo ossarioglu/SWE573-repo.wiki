@@ -1,6 +1,6 @@
 ## 🏡 Wiki Homepage
 [Home](https://github.com/ossarioglu/SWE573-repo/wiki)
-## 🏡 Effort Metrics
+## 📈 Effort Metrics
 [Tracking Effort for SWE573 Course](https://github.com/ossarioglu/SWE573-repo/wiki/Effort-Metrics)
 * [Week #1](https://github.com/ossarioglu/SWE573-repo/wiki/Effort-Metrics#week-1-effort-metrics)
 * [Week #2](https://github.com/ossarioglu/SWE573-repo/wiki/Effort-Metrics#week-2-effort-metrics)
