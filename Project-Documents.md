@@ -44,7 +44,20 @@ Questions below are to detail requirements for project:
 13. Can users search for other users services? Should there be an info page for users?
 14. How can users search for interested topics? Does platform have a detailed search tool?
 15. Should platform offer an automated matching list for users according to their interested topics? Should user run this query when needed?
+16. Should platform has its own online meeting tool?
+17. Should platform has a library or wiki for previously provided services contents (training documents, videos, etc.)
+18. Should platform keep history for all previous events?
+19. Should platform recommend searching user to contact to owner of a historic-event in case there are no found available services?
 
 # Use Cases and Personas
-Case 1 
-Case 2
+## Case 1 : Hulya, Manager, 43
+
+Hulya is a professional at supply chain management for 15 years, and working as a manager at automotive company. She's an engineer, having intense technical skills. She's very good at Microsoft Office programs, and has knowledge as expert level at MS Excel with here experience with complicated logistics routing problems, and supplier constraints. As a manager, she prepares presentations and demonstrate it in front of crowded audiences. She believes that she can share her experience and skills to university students or inexperienced people at business life. She thinks she's competent, and share services on management skills, MS excel in different levels from beginner to advance, communication skills, logistics, and supply chain. She likes painting so much, but has limited time to practice, therefore she's at beginner level. She tends to improve herself if she can find someone to help her on some basic techniques. Unfortunately she is not available for face-to-face activities, she can give only online services. However, she can create some time slot for learning painting.
+
+## Case 2 : Melis, Student, 19
+
+Melis is a junior university student. She's learning Mechanical Engineering. She stays with her family. Even though she studies hard, she finds math, and physics difficult. Her first exams are not that good, and she needs to improve before semester ends. She's also a very social girl, and has a girl-band called BluePink. She has been playing guitar since she was 8 years old, and very good at both classical and electric guitar. Their dream is to have concert at their community and being popular on her guitar skills. By the way, she also plays volleyball very well, and she was at squad for high school team. She's desperate to find some friends to help her for studying math and physics before next exams. She teaches her brother playing guitar, and it looks like she has a talent at teaching as well.
+
+
+## Case 3 : Ahmet, Retired, 65
+
