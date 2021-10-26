@@ -24,7 +24,7 @@ Below are the preliminary requirements for the project:
 17. Any unused time-credit expires in time.
 18. Appointments can be cancelled affecting reputation point.
 19. Platform should have enough capacity for all community.
-20. User can be at only one event at the same time (no double-booking)
+20. User can be only at one event at the same time (no double-booking)
 
 # Elicitation Questions
 
@@ -37,7 +37,13 @@ Questions below are to detail requirements for project:
 6. Should platform calculate the reputation automatically or users give points?
 7. What's the upper time limit for a user?
 8. What's the sign-up bonus for each user?
-9. Can  
+9. Can offering user reject any user's request for service?
+10. Is there any time limitation for offerings? Will it expire during time with a last-date, or valid for all time?
+11. Is there any limitation for offering a service which is already offered and still open (i.e. teaching English)
+12. Is there any limitation for users to get same service more than once?
+13. Can users search for other users services? Should there be an info page for users?
+14. How can users search for interested topics? Does platform have a detailed search tool?
+15. Should platform offer an automated matching list for users according to their interested topics? Should user run this query when needed?
 
 # Use Cases and Personas
 Case 1 
