@@ -13,6 +13,15 @@
 
 ## Week 2 Effort Metrics
 
+6. Examine Wikidata learning : **30 mins**
+8. Prepare Project Requirements : **1 hours**
+9. List Elicitation Questions : **45 mins**
+10. Create scenarios for use cases : **50 mins**
+11. Add a custom sidebar for Wiki : **30 mins**
+12. Create a wiki page for Effort Tracking  : **10 mins**
+13. Create a wiki page for Effort Tracking  : **20 mins**
+14. Update Effort Metrics for Week 2  : **25 mins**
 
+**_Total_**: **4 hours 30 mins**
 
 
