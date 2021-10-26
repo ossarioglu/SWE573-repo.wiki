@@ -12,7 +12,7 @@ Below are the preliminary requirements for the project:
   * Duration for offering
   * Limitation if there are any (such as only on Sundays)
 7. Platform offers services according to availability of time credits.
-8. User gets X Time Credit as bonus for signing up to platform.
+8. User gets time credit as bonus for signing up to platform.
 9. User's time credit decreases as the amount of the service taken.
 10. User get time credits when he/she serves an offering.
 11. Platform measures reputation of users based on their service.
@@ -24,10 +24,21 @@ Below are the preliminary requirements for the project:
 17. Any unused time-credit expires in time.
 18. Appointments can be cancelled affecting reputation point.
 19. Platform should have enough capacity for all community.
+20. User can be at only one event at the same time (no double-booking)
 
-Reqs of projects are
 # Elicitation Questions
-Detail the requirements
+
+Questions below are to detail requirements for project:
+1. Which information should user input at sign up?
+2. How much time can user get when he/she offers a service? Same amount of time offered or with a coefficient?
+3. Is there a time limit for offering and getting service? Daily limit, weekly limit? or hypothetically unlimited ? (even greater than 24 hours/day)
+4. When shoud time credits expires? How many days after earned?
+5. When can a user cancel an appointment without losing reputation?
+6. Should platform calculate the reputation automatically or users give points?
+7. What's the upper time limit for a user?
+8. What's the sign-up bonus for each user?
+9. Can  
+
 # Use Cases and Personas
 Case 1 
 Case 2
