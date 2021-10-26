@@ -18,7 +18,6 @@ I had experience on:
 
 # Contact Information:
 
-[twitter]: https://twitter.com/osman_selcuk_79 
-@osman_selcuk_79
+Twitter: [@osman_selcuk_79](https://twitter.com/osman_selcuk_79)
 
 LinkedIn: [Osman Selçuk Sarıoğlu](https://www.linkedin.com/in/osman-sel%C3%A7uk-sar%C4%B1o%C4%9Flu-a9b2622b/)
