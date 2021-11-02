@@ -49,7 +49,7 @@ Questions below are to detail requirements for project:
 18. Should platform keep history for all previous events?
 19. Should platform recommend searching user to contact to owner of a historic-event in case there are no found available services?
 
-# Use Cases and Personas
+# Personas
 ## Case 1 : Hulya, Manager, 43
 
 Hulya is a professional at supply chain management for 15 years, and working as a manager at automotive company. She's an engineer, having intense technical skills. She's very good at Microsoft Office programs, and has knowledge as expert level at MS Excel with here experience with complicated logistics routing problems, and supplier constraints. As a manager, she prepares presentations and demonstrate it in front of crowded audiences. She believes that she can share her experience and skills to university students or inexperienced people at business life. She thinks she's competent, and share services on management skills, MS excel in different levels from beginner to advance, communication skills, logistics, and supply chain. She likes painting so much, but has limited time to practice, therefore she's at beginner level. She tends to improve herself if she can find someone to help her on some basic techniques. Unfortunately she is not available for face-to-face activities, she can give only online services. However, she can create some time slot for learning painting.
