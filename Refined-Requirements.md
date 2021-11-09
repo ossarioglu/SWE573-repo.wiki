@@ -21,10 +21,10 @@ Below are the refined requirements for the project:
 1. Users can search and find services at platform.
 1. Users should have enough time credit to get a service.
 1. When a user creates a service at platform, he/she should:
-  * Describe service offered in details: content, topics
-  * Duration for offering
-  * Limitation if there are any (such as only on Sundays)
-7. Platform offers services according to availability of time credits.
+    * Describe service offered in details: content, topics
+    * Duration for offering
+    * Limitation if there are any (such as only on Sundays)
+1. Platform offers services according to availability of time credits.
 1. User gets time credit as bonus for signing up to platform.
 1. User's time credit decreases as the amount of the service taken.
 1. User get time credits when he/she serves an offering.
