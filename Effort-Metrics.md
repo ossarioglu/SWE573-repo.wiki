@@ -24,4 +24,10 @@
 
 **_Total_**: **4 hours 30 mins**
 
+## Week 3 Effort Metrics
+
+15. Refine Requirements  : **40 mins**
+16. Refine Personas  : **15 mins**
+
+**_Total_**: **55 mins**
 
