@@ -10,7 +10,8 @@
 [What's Git and its functions?](https://github.com/ossarioglu/SWE573-repo/wiki/GIT)  
 [What's Wikidata and Usage?](https://github.com/ossarioglu/SWE573-repo/wiki/WikiData)
 ## 📊 Project Documents
-[Preliminary Requirements](https://github.com/ossarioglu/SWE573-repo/wiki/Preliminary-Requirements)  
-[Elicitation Questions](https://github.com/ossarioglu/SWE573-repo/wiki/Elicitation-Questions)   
-[Refined Requirements](https://github.com/ossarioglu/SWE573-repo/wiki/Refined-Requirements)  
-[Use Case and Personas](https://github.com/ossarioglu/SWE573-repo/wiki/Use-Case-and-Personas)   
+### Requirements Analysis
+  * [Preliminary Requirements](https://github.com/ossarioglu/SWE573-repo/wiki/Preliminary-Requirements)  
+  * [Elicitation Questions](https://github.com/ossarioglu/SWE573-repo/wiki/Elicitation-Questions)   
+  * [Refined Requirements](https://github.com/ossarioglu/SWE573-repo/wiki/Refined-Requirements)  
+  * [Use Case and Personas](https://github.com/ossarioglu/SWE573-repo/wiki/Use-Case-and-Personas)   
