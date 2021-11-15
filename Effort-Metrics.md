@@ -26,8 +26,9 @@
 
 ## Week 3 Effort Metrics
 
-15. Refine Requirements  : **40 mins**
+15. Refine Requirements  : **30 mins**
 16. Refine Personas  : **15 mins**
+19. Update Effort Metrics for Week 2  : **10 mins**
 
 **_Total_**: **55 mins**
 
