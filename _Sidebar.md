@@ -7,10 +7,10 @@
 * [Week #3](https://github.com/ossarioglu/SWE573-repo/wiki/Effort-Metrics#week-3-effort-metrics)
 
 ## 📝 Research Documents
-[What's Git and its functions?](https://github.com/ossarioglu/SWE573-repo/wiki/Research-Notes#whats-git-and-what-are-its-functions)  
-[What's Wikidata and Usage?](https://github.com/ossarioglu/SWE573-repo/wiki/Research-Notes#whats-wikidata-and-usage)
+[What's Git and its functions?](https://github.com/ossarioglu/SWE573-repo/wiki/GIT)  
+[What's Wikidata and Usage?](https://github.com/ossarioglu/SWE573-repo/wiki/WikiData)
 ## 📊 Project Documents
-[Preliminary Requirements](https://github.com/ossarioglu/SWE573-repo/wiki/Project-Documents#requirements-and-expectations)  
-[Elicitation Questions](https://github.com/ossarioglu/SWE573-repo/wiki/Project-Documents#elicitation-questions)   
+[Preliminary Requirements](https://github.com/ossarioglu/SWE573-repo/wiki/Preliminary-Requirements)  
+[Elicitation Questions](https://github.com/ossarioglu/SWE573-repo/wiki/Elicitation-Questions)   
 [Refined Requirements](https://github.com/ossarioglu/SWE573-repo/wiki/Refined-Requirements)  
-[Personas](https://github.com/ossarioglu/SWE573-repo/wiki/Project-Documents#use-cases-and-personas)   
+[Use Case and Personas](https://github.com/ossarioglu/SWE573-repo/wiki/Use-Case-and-Personas)   
