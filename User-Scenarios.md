@@ -56,6 +56,32 @@ Melis wants to take face-to-face "Math" lesson on Saturdays. She has just joined
 - Melis enters the system via webpage by inputting login credentials.
 - At the main page there search text field (search bar)
 - Below of this search bar, there hyperlink mentioned "Detailed Search"
+- Melis enters "#math #class" at Search bar, and click Search button
+- Search results are listed at the same page containing information below:
+    - Service Name
+    - Duration (Duration means credit to be deducted at the same time)
+    - Time
+    - Service provider name
+    - Reputation Rating of service provider
+    - Location ("Online" if it's not face-to-face)
+    - Apply button
+- Melis sees first 20 search results. If she scrolls down, further query results are uploaded
+- Results are listed according to sorting earliest activity on top
+- When Melis clicks on "Apply" button, if she has available credit, her credit is deducted, and a notification appears about confirmation of her application.
+- If Melis doesn't have enough credit, she receives an alert about this.
+- If Melis wants to learn more details about profile of user, she can click on user name
+- If Melis wants to see detailed view of offering, she clicks on the event
+- In case Melis wants to have a detailed search, she clicks on "Detailed Search" hyperlink.
+- In detailed search, Melis gets additional inputs for progress
+    - Keywords
+    - Category
+    - Duration interval (Min-Max)
+    - Time interval from search (Start-End)
+    - Face-to-Face / Online 
+    - Location if Face-to-Face is selected
+    - Minimum Reputation Rating of service provider
+    - Apply button
+- When she clicks on Apply button, search results are listed matching with criteria above
 
 
 ## Create a new service
