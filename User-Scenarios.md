@@ -83,9 +83,31 @@ Melis wants to take face-to-face "Math" lesson on Saturdays. She has just joined
     - Apply button
 - When she clicks on Apply button, search results are listed matching with criteria above
 
-
 ## Create a new service
 
+Ahmet took "Tango" lessons 4 times with this system, and he joined to a dance club with direction of his tango instructor Birsen. Now, he believes he can also add some offering about "Gardening" and collaborate with community.
+
+- Ahmet enters the system via webpage by inputting login credentials.
+- On right top of the website, he sees his profile picture, and arrow pointing below.
+- When he clicks on his profile picture, he sees options for actions:
+    - User name as information
+    - Remaining credits as information
+    - Reputation Rating as information
+    - Create a new service
+    - Search for a service 
+    - Update Profile
+    - Logout
+- When Ahmet clicks on "Create a new service", he's directed to create the service page.
+- At this page, he sees input text fields, and he starts to fill them.
+    - Service Name: Let's plant together
+    - Duration: 2 hours
+    - Time : 27/11/2021 10:00
+    - Location: Marmaris, Muğla  
+    - Keywords: #Gardening, #Flowers, #Planting,
+    - Category: 
+    - Apply button
+
+TBC
 
 
 ## Assign services to applied users
