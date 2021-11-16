@@ -103,12 +103,14 @@ Ahmet took "Tango" lessons 4 times with this system, and he joined to a dance cl
     - Duration: 2 hours
     - Time : 27/11/2021 10:00
     - Location: Marmaris, Muğla  
-    - Keywords: #Gardening, #Flowers, #Planting,
-    - Category: 
-    - Apply button
-
-TBC
-
+    - Keywords: #Gardening, #Flowers, #Planting
+    - Category: Courses -> Gardening
+    - Details of Activity : I have a garden for last 10 years. I have different types of flowers, fruit trees, and I also plant vegetables every season. For people interested in gardening, I will set a 2 hour session regularly for group of minimum 3 people. We can seed seasonal vegetables and flowers, collect fruits.
+    - Latest Application: 22/11/2021 00:00
+    - Recurrence: 5
+    - Latest Time to Cancel: 23/11/2021 00:00
+- Ahmet clicks on Create button after filling all fields.
+- He gets a notification alert, mentioning it's successfully created or failure notification after validating his inputs.
 
 ## Assign services to applied users
 
