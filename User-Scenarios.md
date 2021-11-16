@@ -1,4 +1,4 @@
-# User Scenarios for different system requirements
+# User Scenarios for different system capabilities
 
 ## Visit as a guest user
 Hülya has heard from her friends about a community that people share services each other. Even though she had very positive feedbacks about this system, she wants to observe its website before joining the community.
@@ -48,9 +48,14 @@ After her observation on system, Hülya wants to join the community and decided 
     - Picture is optional
 - In order to finish sign-up process, Hülya clicks on "Signup".
 - If she didn't write input for mandatory fields, she gets alerts next to relevant input field with font color "Red"
+- When signup process is completed, a "Welcome Page" appears a message "Welcome Hülya, we are glad that you joined our community", "You have 10 credits as start-up bonus. You can use them while taking services. You can earn credits by collaborating with community and giving service"
+- 10 credits is a default value. It's parametric, and set-by admin of system.
 
 ## Search for services
-
+Melis wants to take face-to-face "Math" lesson on Saturdays. She has just joined the community, and having 10 credit. She will search for suitable math lessons.
+- Melis enters the system via webpage by inputting login credentials.
+- At the main page there search text field (search bar)
+- Below of this search bar, there hyperlink mentioned "Detailed Search"
 
 
 ## Create a new service
