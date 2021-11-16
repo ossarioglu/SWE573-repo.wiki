@@ -94,6 +94,7 @@ Ahmet took "Tango" lessons 4 times with this system, and he joined to a dance cl
     - Remaining credits as information
     - Reputation Rating as information
     - Create a new service
+    - Respond to offerings
     - Search for a service 
     - Update Profile
     - Logout
@@ -107,6 +108,7 @@ Ahmet took "Tango" lessons 4 times with this system, and he joined to a dance cl
     - Category: Courses -> Gardening
     - Details of Activity : I have a garden for last 10 years. I have different types of flowers, fruit trees, and I also plant vegetables every season. For people interested in gardening, I will set a 2 hour session regularly for group of minimum 3 people. We can seed seasonal vegetables and flowers, collect fruits.
     - Latest Application: 22/11/2021 00:00
+    - Number of people: 10
     - Recurrence: 5
     - Latest Time to Cancel: 23/11/2021 00:00
 - Ahmet clicks on Create button after filling all fields.
@@ -114,7 +116,36 @@ Ahmet took "Tango" lessons 4 times with this system, and he joined to a dance cl
 
 ## Assign services to applied users
 
-
+After Ahmet published his offering, he had received 6 application notifications about it. He also received a notification at  22/11/2021 00:00 that application window is closed, so he can assign who to select to event.
+- On right top of the website, he sees his profile picture, and arrow pointing below.
+- When he clicks on his profile picture, he sees options for actions:
+    - User name as information
+    - Remaining credits as information
+    - Reputation Rating as information
+    - Create a new service
+    - Respond to offerings
+    - Search for a service 
+    - Update Profile
+    - Logout
+- He sees a notification ( 6 in an orange circle) near to  "Respond to offerings"
+- When Ahmet clicks on "Respond to offerings", he's directed to related page.
+- In this page there is list of users applied for event
+- At the top of the list, he gets a notification mentioning "6 application is received against 10 capacity. Do you want to proceed?" and there are Yes/No buttons.
+- If Ahmet clicks on "No", event is cancelled and a notification is sent to users applied: "Event is cancelled due to insufficient applications to organize the event".
+- Since Ahmet was ok to facilitate the activity with minimum 3 users, he clicks on "Yes", and this activates editing list.
+- In the list, there are information about users:
+    - "New" sticker if user is new comer
+    - User Picture if available 
+    - User Name
+    - Reputation Rating
+    - Number of offerings applied / participated / % of participation
+    - Location
+    - Approve button for each line
+- Ahmet clicks Approve button for users he selected. When he selects, "Approve" button transformes a "Check" icon for users he selected.
+- If there were more than 10 applications, Ahmet would have "Remaining Capacity" notification at the top of the list. As he selects users, this number is deducted. When there is "0" remaining capacity, and he selects a user, he gets an alert "Not available capacity".
+- After he finishes selection, he clicks on "Finish" button to finalize process.
+- If he didn't allocate all available capacity he gets an alert "Whether he wants to proceed or not" with a Yes/No selection. 
+- When process is finalized, all selected users get a notification with a message whether they are selected or not.
 
 ## Create an event
 
