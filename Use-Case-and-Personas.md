@@ -18,7 +18,7 @@ Melis is a junior university student. She's learning Mechanical Engineering. She
 ## Case 3 : Ahmet, Retired, 75
 Ahmet is a retired software engineer. He's living with his wife at Muğla, and spending most of his time at their garden and PC. After retirement, he searched for new hobbies, and now he has a garden with full of different kinds of flowers. He spent 10 years to organize it, and his garden is his precious. Even his grandchildren cause mess at garden when they visit, he doesn't bother as before. He finds this new opportunity to seed new plants and flowers. As a software engineer, he has quite enough experience for web page development. So he decided to combine his experience on previous job and his hobby. He created a website about planting, flowers, and gardening. He demonstrates views from his garden at this webpage. The webpage has interactions as well, and he's very happy to get positive feedbacks about his planting skills. He even invited some of the very interested web-visitors to his garden, and showed some gardening skills to invitees as well. As a discipline old corporate-employee, he still has a checklist for to-do for his retirement period. Top item is to learn tango with his wife. He couldn't find a proper dance course at community fitting at his criteria. Course schedule should be dynamic, and pace should fit his age.
 * **Good at :** #Software_Engineering, #Gardening, #Flowers, #Planting, #Web_Development
-* **Wants to Learn :** #Tango, #Physics, 
+* **Wants to Learn :** #Tango
 * **Availability :** Face-to-Face
 * **Location:** Muğla
 
