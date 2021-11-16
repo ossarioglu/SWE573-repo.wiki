@@ -147,7 +147,5 @@ After Ahmet published his offering, he had received 6 application notifications 
 - If he didn't allocate all available capacity he gets an alert "Whether he wants to proceed or not" with a Yes/No selection. 
 - When process is finalized, all selected users get a notification with a message whether they are selected or not.
 
-## Create an event
-
 
 
