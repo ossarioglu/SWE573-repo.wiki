@@ -24,6 +24,8 @@ Below is the class diagram for the project:
 ![Offer Service](https://user-images.githubusercontent.com/92673495/144069789-388b17f9-60bf-49d2-8308-81f462f37596.png)
 
 ## Search Offering
-
+![Search Offering](https://user-images.githubusercontent.com/92673495/144070458-4d6b7789-f9de-4a62-b740-533018c95a5d.png)
 
 ## Apply Offering
+
+![Apply Offering](https://user-images.githubusercontent.com/92673495/144070864-c2d7ead7-da3a-4930-87f5-8c0c1477e837.png)
