@@ -15,3 +15,10 @@ Below is the class diagram for the project:
 ## Version 2
 
 ![Class Diagram v2](https://user-images.githubusercontent.com/92673495/144063661-3a95340f-46fb-43dc-b5ed-85612990b4e8.png)
+
+
+# Sequence Diagrams
+
+## Offer Service
+
+![Offer Service](https://user-images.githubusercontent.com/92673495/144069789-388b17f9-60bf-49d2-8308-81f462f37596.png)
