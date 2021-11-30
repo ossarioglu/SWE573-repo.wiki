@@ -5,6 +5,10 @@
 * [Week #1](https://github.com/ossarioglu/SWE573-repo/wiki/Effort-Metrics#week-1-effort-metrics)
 * [Week #2](https://github.com/ossarioglu/SWE573-repo/wiki/Effort-Metrics#week-2-effort-metrics)
 * [Week #3](https://github.com/ossarioglu/SWE573-repo/wiki/Effort-Metrics#week-3-effort-metrics)
+* [Week #4](https://github.com/ossarioglu/SWE573-repo/wiki/Effort-Metrics#week-4-effort-metrics)
+* [Week #5](https://github.com/ossarioglu/SWE573-repo/wiki/Effort-Metrics#week-5-effort-metrics)
+* [Week #6](https://github.com/ossarioglu/SWE573-repo/wiki/Effort-Metrics#week-6-effort-metrics)
+
 
 ## 📝 Research Documents
 [What's Git and its functions?](https://github.com/ossarioglu/SWE573-repo/wiki/GIT)  
