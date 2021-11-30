@@ -18,5 +18,7 @@
   * [Preliminary Requirements](https://github.com/ossarioglu/SWE573-repo/wiki/Preliminary-Requirements)  
   * [Elicitation Questions](https://github.com/ossarioglu/SWE573-repo/wiki/Elicitation-Questions)   
   * [Refined Requirements](https://github.com/ossarioglu/SWE573-repo/wiki/Refined-Requirements)  
+### Design
   * [Use Case and Personas](https://github.com/ossarioglu/SWE573-repo/wiki/Use-Case-and-Personas)   
   * [User Scenarios for different system capabilities](https://github.com/ossarioglu/SWE573-repo/wiki/User-Scenarios)
+  * [Diagrams](https://github.com/ossarioglu/SWE573-repo/wiki/Diagrams)
