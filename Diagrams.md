@@ -8,4 +8,4 @@ Below is the use case diagram for the project.
 
 Below is the class diagram for the project
 
-![https://user-images.githubusercontent.com/92673495/144048205-8098445a-aa04-4624-8f69-fc5135b859ba.png](Class Diagram)
+![Class Diagram](https://user-images.githubusercontent.com/92673495/144048205-8098445a-aa04-4624-8f69-fc5135b859ba.png)
