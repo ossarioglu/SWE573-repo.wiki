@@ -14,4 +14,4 @@ Below is the class diagram for the project:
 
 ## Version 2
 
-![Class Diagram v2](https://user-images.githubusercontent.com/92673495/144060720-8dfb092d-5583-4330-88c6-6570de6556a2.png)
+![Class Diagram v2](https://user-images.githubusercontent.com/92673495/144063661-3a95340f-46fb-43dc-b5ed-85612990b4e8.png)
