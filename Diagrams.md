@@ -22,3 +22,8 @@ Below is the class diagram for the project:
 ## Offer Service
 
 ![Offer Service](https://user-images.githubusercontent.com/92673495/144069789-388b17f9-60bf-49d2-8308-81f462f37596.png)
+
+## Search Offering
+
+
+## Apply Offering
