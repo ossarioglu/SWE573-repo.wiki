@@ -41,3 +41,23 @@
 
 
 **_Total_**: **5 hours 35 mins**
+
+## Week 5 Effort Metrics
+
+17. Update Wiki Page Structure  : **45 mins**
+18. List Scenarios for requirements  : **4 hours 30 mins**
+27. Define Milestones for project  : **20 mins**
+25. Update Effort Metrics for Week 4  : **10 mins**
+
+
+**_Total_**: **5 hours 35 mins**
+
+## Week 6 Effort Metrics
+
+17. Update Wiki Page Structure  : **45 mins**
+18. List Scenarios for requirements  : **4 hours 30 mins**
+27. Define Milestones for project  : **20 mins**
+25. Update Effort Metrics for Week 4  : **10 mins**
+
+
+**_Total_**: **5 hours 35 mins**
